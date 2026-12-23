@@ -8,7 +8,7 @@ export const site = {
   location: 'Nagpur, India',
   timeZone: 'Asia/Kolkata',
   timeZoneLabel: 'IST',
-  url: 'https://roshanawari.vercel.app',
+  url: 'https://portfolio-nud2.vercel.app',
   tagline: 'Engineering student building intelligent, scalable AI & ML systems.',
   roles: [
     'AI & ML Developer',
